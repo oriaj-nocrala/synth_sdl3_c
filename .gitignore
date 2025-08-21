@@ -44,3 +44,7 @@ bin/
 obj/
 debug/
 release/
+
+# SoundFont files (large binary files)
+sf2/
+*.sf2
